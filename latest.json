@@ -1,8 +1,8 @@
 {
-    "version":  "0.4.1",
+    "version":  "0.4.2",
     "engine":  "4.7.2",
-    "pck_url":  "https://raw.githubusercontent.com/LicitYT/sleeper-updates/main/SLEEPER-0.4.1.pck",
-    "sha256":  "029f4806dd7c7bcfde1f2709d7c76fed1a918ebb1e3949f4d5a79f945a2868ea",
-    "size":  1959672,
-    "full_url":  "https://github.com/LicitYT/sleeper-updates"
+    "pck_url":  "https://raw.githubusercontent.com/Lysitt/sleeper-updates/main/SLEEPER-0.4.2.pck",
+    "sha256":  "178fbb392a8c30d384df46d511b025e6f2dac43fa363304e259bddb396a579da",
+    "size":  1959640,
+    "full_url":  "https://github.com/Lysitt/sleeper-updates"
 }
