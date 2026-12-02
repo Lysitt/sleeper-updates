@@ -6,6 +6,13 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.7.1 (2026-12-02): Garage makeover
+- **New garage look:** darker, cleaner screen with rounded cards, pill-shaped tabs (the open one glows orange), rounded buttons and orange progress bars. Every tab gets it.
+- **New top bar:** a bold SLEEPER logo, and your day, time, money, energy, rep tier and pay laid out in separate slots.
+- **Car tab redesign:** big car name and paint, stat tiles (power, weight, drive, grip, sleeper bonus), Specs and Condition side by side, the car's description, and a big **Night Run** button right on the Car tab.
+- **Car preview** gets the maker name and a FWD/RWD badge.
+- **Activity log** is easier to read: timestamps in grey, money earned in green, money spent in red.
+
 ## v0.7.0 (2026-12-02): Reputation tiers
 - **Five tiers:** Nobody, Local, Known, Respected, Legend. Your tier and progress show on the garage top bar and at the top of the Races tab.
 - **Promotion races:** once you have the rep for the next tier, a promotion race opens at the top of the Races tab. Win it to move up: Marcus on the pass (Local), Nash's highway roll (Known), lead/chase with Saya (Respected), and The Ghost (Legend).
