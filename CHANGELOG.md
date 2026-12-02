@@ -6,6 +6,12 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.5.1 (2026-12-01): Your saves are safe
+- **Automatic save backups:** the game keeps your last 12 saves (one per in-game day, plus one every 10 minutes of play).
+- **Saves & backups** on the main menu: see every backup (day, car, money, rep) and restore any of them. Restoring backs up your current save first, so it's always undoable.
+- **Crash-proof saving:** the game writes and checks a temporary file before replacing your save, so a crash or power cut mid-save can't wipe it. A damaged save is recovered from the newest backup automatically.
+- **New Game asks first** if you already have a save, and backs the old one up before replacing it.
+
 ## v0.5.0 (2026-12-01): Racing
 - **Races tab in the garage:** real AI opponents with their own builds, entry fees, purses and rep. Bigger races unlock as your rep grows.
 - **Drag racing:** a quarter mile on the old airfield strip with a real start tree. Leave on the green; jump it and you red-light. You get a timeslip with reaction time, 60 ft, ET and trap speed.
