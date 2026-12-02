@@ -6,6 +6,15 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.5.0 (2026-12-01): Racing
+- **Races tab in the garage:** real AI opponents with their own builds, entry fees, purses and rep. Bigger races unlock as your rep grows.
+- **Drag racing:** a quarter mile on the old airfield strip with a real start tree. Leave on the green; jump it and you red-light. You get a timeslip with reaction time, 60 ft, ET and trap speed.
+- **Roll racing:** cruise side by side at 40 mph, floor it at the line, half mile.
+- **Touge:** 1v1 down the new **Kurotani Pass** mountain road.
+- **Time trial:** run the pass alone against a target time.
+- **Five rivals:** Tanner (stock Corsa), Marcus (KZ-GE Corsa), Dee (VTS Overture), Kaito (Red Top Overture, touge specialist) and Rook (K-swap Overture).
+- **Physics fix:** cars were getting twice their real engine force. Acceleration is now realistic (a stock Corsa runs about 18 s in the quarter mile). The night-run rival time still fits.
+
 ## v0.4.2 (2026-11-30)
 - Update links moved to the renamed GitHub account (**Lysitt**). Installed games switch over automatically.
 - Build output is no longer scanned by the editor (fixes stray files in the browser build).
