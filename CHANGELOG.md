@@ -6,6 +6,11 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.6.1 (2026-12-02): Handbrake, neutral, grounded scenery
+- **Handbrake feels right:** it now builds up as you hold it instead of locking the rear wheels instantly. A quick tap nudges the tail out without killing your speed; hold it to really slide.
+- **Neutral gear:** press **N** (B on a controller) to drop into neutral and coast or rev freely, press N again to go back in gear. Manual shifting now goes R - N - 1 - 2.
+- **No more floating scenery:** power poles, trees, rocks and signs now sit on the ground you actually see, even on slopes.
+
 ## v0.6.0 (2026-12-02): Hills, dyno, fair rivals
 - **Real terrain:** every map now has hills. The back road rolls up and down, **Kurotani Pass climbs about 110 m** with rock walls on one side and cliffs on the other, and the airfield sits in a valley.
 - **Guardrails** on drop-offs and around sharp bends (you can hit them), curve warning signs, chevrons on the hairpins.
