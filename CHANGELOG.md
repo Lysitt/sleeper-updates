@@ -6,6 +6,20 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.6.0 (2026-12-02): Hills, dyno, fair rivals
+- **Real terrain:** every map now has hills. The back road rolls up and down, **Kurotani Pass climbs about 110 m** with rock walls on one side and cliffs on the other, and the airfield sits in a valley.
+- **Guardrails** on drop-offs and around sharp bends (you can hit them), curve warning signs, chevrons on the hairpins.
+- **Scenery** (all off the track): mountains on the horizon, distant town lights, farms with barns, silos and yard lights, a power line, boulders on the pass, hangars, a control tower and blue edge lights at the airfield.
+- **Maintenance, simplified:** the old puzzle repairs are gone. Your car now has normal upkeep: oil, plugs, air filter, coolant, brake pads, tires, battery, timing belt, clutch and engine. Inspect it, then service each item DIY (time) or at the shop (money). Worn parts cost power, brakes or grip, and the dash warns you. Ignore it long enough and the belt snaps or the engine seizes.
+- **Dyno tab:** dyno pulls ($60) draw your power and torque curves. **Test day** ($20) on the strip gives your 0-60, quarter mile and top speed.
+- **Power you can see:** a bone-stock car shows its factory hp. Once you modify it, it shows **Unknown hp** until you dyno it.
+- **Fair rivals:** rivals build their cars from the same parts you can buy, at a level close to yours. Some nights they're faster, some nights slower, and the results show what they brought.
+- **Difficulty** in Settings: Easy, Normal or Hard.
+- **Drag staging:** hold Space to stage (you can rev on the line), let go on the green. Let go early and you red-light.
+- **Lead/chase touge** against Kaito: two runs, you lead one and chase one, total time wins.
+- **No more cutting:** leaving the road to skip a section disqualifies you in races and voids free-roam runs.
+- Rivals that crash or get stuck get put back on the road. Races time out after 5 minutes.
+
 ## v0.5.1 (2026-12-01): Your saves are safe
 - **Automatic save backups:** the game keeps your last 12 saves (one per in-game day, plus one every 10 minutes of play).
 - **Saves & backups** on the main menu: see every backup (day, car, money, rep) and restore any of them. Restoring backs up your current save first, so it's always undoable.
