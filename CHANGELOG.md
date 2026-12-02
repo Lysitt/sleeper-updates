@@ -6,6 +6,19 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.8.0 (2026-12-02): Real progression
+- **Own more than one car.** The new **Market** tab shows your garage bays (2 to start; rent the bigger unit for 4) and lets you switch which car is in the work bay, or sell one.
+- **Used-car market:** five new listings every morning, from $500 beaters to finished builds. Condition is hidden until you spend an hour looking a car over. Better builds show up as your rep grows; wild builds need Known.
+- **Two new cars (market only):**
+  - **1989 Akagi Kestrel GT-S** (AK8): a light RWD liftback with a rev-happy 1.6. Swap in the 20-valve AG16-S, or go all the way with the RS20 2.0 (gearbox, ECU and conversion harness).
+  - **1996 Ostra Rally 1.8** (OR3): a FWD hot hatch. The swap everyone wants is the TD18-R high-cam engine from the homologation car (cam switch at 6,100, 8,400 rpm), plus the close-ratio LSD gearbox.
+- **Job ladder:** Lube tech → Service tech → Mechanic → Shop foreman, each paying more. Promotions come from shifts worked, repairs you did yourself, and (for the top two) your rep. Ask on the Day / Night tab.
+- **Delivery runs:** three delivery jobs a night on the back road. Late costs you, and on fragile loads every hit costs you. Delivery pay counts toward quitting your job.
+- **Under the car:** wheel wells are proper lined pockets now (no more seeing daylight through them). Every corner has its rotor or drum, caliper, knuckle, control arms, tie rod, sway-bar link and CV axle. The Corsa and Rally use struts, the Overture double wishbones, the Kestrel a RWD driveshaft and rear diff. Plus subframes, oil pan, gearbox, mid-pipe, catalytic converter and fuel tank underneath.
+- **New parts:** coilovers for every car (adjustable look, coloured springs and collars) and a **big brake kit** (red 4-piston calipers, slotted rotors, brakes 25% harder, needs 15" wheels).
+- **New Corsa front end:** wrap-around headlights with amber corners, slim chrome grille, a proper bumper intake and corner markers.
+- **Fix:** you could see the taillights glowing through the side windows. Taillights now sit flush on the body, and the third brake light has a proper housing.
+
 ## v0.7.2 (2026-12-02): Better cars, visible parts, dyno tuning
 - **Cars look more real:** see-through tinted glass with a full interior behind it (seats, dash, steering wheel, mirror), proper windshield pillars, hood, trunk and bumper shut lines, a cowl panel, fuel door, emblems and a lower grille. The Corsa gets mud flaps.
 - **Suspension and brakes you can see:** brake discs and calipers behind the spokes, struts, coil springs and control arms in the wheel wells. They turn with the steering. Lowering springs are red, so you can tell from outside.
