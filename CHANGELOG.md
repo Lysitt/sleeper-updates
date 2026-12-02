@@ -6,6 +6,14 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.7.2 (2026-12-02): Better cars, visible parts, dyno tuning
+- **Cars look more real:** see-through tinted glass with a full interior behind it (seats, dash, steering wheel, mirror), proper windshield pillars, hood, trunk and bumper shut lines, a cowl panel, fuel door, emblems and a lower grille. The Corsa gets mud flaps.
+- **Suspension and brakes you can see:** brake discs and calipers behind the spokes, struts, coil springs and control arms in the wheel wells. They turn with the steering. Lowering springs are red, so you can tell from outside.
+- **Mods show on the car:** stock, cat-back (polished tip + resonator) and straight-pipe (burnt slash-cut tip) exhausts each look different; a fitted front lip follows the bumper; the dashcam sits behind the mirror; LED bulbs light whiter; stripping the interior really removes the back seat.
+- **Shop pictures:** every part in the shop and inventory has its own picture.
+- **Dyno tuning:** buy the **tuning laptop** ($180, Shop tools) and rewrite the ECU's ignition timing and fuel mixture on the Dyno tab. Standalone/socketed ECUs also unlock the cam switch point and rev limiter. Your previous pull stays on the graph, faded, so you can compare. Push timing too far and the engine knocks (less power, and heavy knock damages it); run it lean and it runs hot. Worn engines knock sooner.
+- Rims are open behind the spokes now, and chrome/metal parts reflect light instead of looking black.
+
 ## v0.7.1 (2026-12-02): Garage makeover
 - **New garage look:** darker, cleaner screen with rounded cards, pill-shaped tabs (the open one glows orange), rounded buttons and orange progress bars. Every tab gets it.
 - **New top bar:** a bold SLEEPER logo, and your day, time, money, energy, rep tier and pay laid out in separate slots.
