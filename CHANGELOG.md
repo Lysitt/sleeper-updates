@@ -6,6 +6,19 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.7.0 (2026-12-02): Reputation tiers
+- **Five tiers:** Nobody, Local, Known, Respected, Legend. Your tier and progress show on the garage top bar and at the top of the Races tab.
+- **Promotion races:** once you have the rep for the next tier, a promotion race opens at the top of the Races tab. Win it to move up: Marcus on the pass (Local), Nash's highway roll (Known), lead/chase with Saya (Respected), and The Ghost (Legend).
+- **Three new rivals:** Nash (a full-build Corsa that looks like a rental), Saya (the best driver on the pass) and The Ghost (a primer-grey Overture nobody can identify). New races: Quarter mile vs Nash, Touge vs Saya, Roll race vs The Ghost.
+- **Top parts are tier-locked:** the Red Top, the LSD gearbox and the tuned ECU need Known; the remanufactured KZ-GE, the Linkx standalone and the whole K-swap need Respected. Junkyard swaps stay open to everyone.
+- **Rivals play by the same rules:** they never bring parts your tier can't buy, and they drive a little sharper as you climb.
+- **Races and sponsors unlock by tier** instead of by a raw rep number.
+- **Clean driving pays:** finish a run or race with no hits, no resets and no off-roading for bonus rep. Hard hits into walls, rails or cliffs cost a little rep.
+- **Meets:** park at the lit meet spot for a few seconds to check in (rep once a night, more if the car's look or build changed since last time).
+- Losing a race now costs 1 rep, and bailing mid-race costs 3, but **rep never drops below your tier**, so you can't lose a tier.
+- Old saves land straight in the tier your rep has earned.
+- **Fix:** in roll races your car coasted during the 40 mph cruise and reached the line about 40 m behind the rival. Roll races start even now.
+
 ## v0.6.1 (2026-12-02): Handbrake, neutral, grounded scenery
 - **Handbrake feels right:** it now builds up as you hold it instead of locking the rear wheels instantly. A quick tap nudges the tail out without killing your speed; hold it to really slide.
 - **Neutral gear:** press **N** (B on a controller) to drop into neutral and coast or rev freely, press N again to go back in gear. Manual shifting now goes R - N - 1 - 2.
