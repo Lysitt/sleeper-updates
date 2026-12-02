@@ -6,4 +6,6 @@ Current version: **0.4.2**
 
 Play in your browser (solo; online needs the download): https://lysitt.github.io/sleeper-updates/
 
+What's new: see [CHANGELOG.md](CHANGELOG.md).
+
 Fresh install: download `full/SLEEPER-windows.zip` (PC) or `full/SLEEPER-mac.zip` (Mac) and follow `full/HOW-TO-INSTALL.txt`.
