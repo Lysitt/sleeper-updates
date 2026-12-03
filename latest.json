@@ -1,8 +1,8 @@
 {
-    "version":  "0.9.1",
+    "version":  "0.9.2",
     "engine":  "4.7.2",
-    "pck_url":  "https://raw.githubusercontent.com/Lysitt/sleeper-updates/main/SLEEPER-0.9.1.pck",
-    "sha256":  "e0e382d6d2e22f29d7f1842e6e4111289ab6ac7ac6ed881a00ccffbefb59a529",
-    "size":  8923032,
-    "full_url":  "https://github.com/Lysitt/sleeper-updates"
+    "pck_url":  "https://raw.githubusercontent.com/Lysitt/sleeper-updates/main/SLEEPER-0.9.2.pck",
+    "sha256":  "70097a902d995a5d0d1ee70cf17cd5e7d648d819fe8a34c8f922ed6f9076a62d",
+    "size":  8922936,
+    "full_url":  "https://github.com/Lysitt/sleeper-updates/releases/latest"
 }

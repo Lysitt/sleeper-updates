@@ -2,10 +2,10 @@
 
 This repo only holds release files for SLEEPER. The game checks `latest.json` here on launch and updates itself.
 
-Current version: **0.9.1**
+Current version: **0.9.2**
 
 Play in your browser (solo; online needs the download): https://lysitt.github.io/sleeper-updates/
 
 What's new: see [CHANGELOG.md](CHANGELOG.md).
 
-Fresh install: download `full/SLEEPER-windows.zip` (PC) or `full/SLEEPER-mac.zip` (Mac) and follow `full/HOW-TO-INSTALL.txt`.
+Fresh install: grab `SLEEPER-windows.zip` (PC) or `SLEEPER-mac.zip` (Mac) from the [latest release](https://github.com/Lysitt/sleeper-updates/releases/latest) and follow `HOW-TO-INSTALL.txt` there.

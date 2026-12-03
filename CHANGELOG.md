@@ -2,9 +2,13 @@
 
 Every version of SLEEPER, newest first. The desktop game updates itself when you launch it, and the browser version updates when the site does.
 
-**Play:** [in your browser](https://lysitt.github.io/sleeper-updates/) · [downloads (Mac / Windows)](https://github.com/Lysitt/sleeper-updates/tree/main/full)
+**Play:** [in your browser](https://lysitt.github.io/sleeper-updates/) · [downloads (Mac / Windows)](https://github.com/Lysitt/sleeper-updates/releases/latest)
 
 ---
+
+## v0.9.2 (2026-12-03): Sponsors without the nagging
+- **Sponsors are optional bonus money now.** Hit a sponsor's weekly deliverables and they pay on rent day like before. Miss a week and they simply don't pay that week: no strikes, no "one more strike" warnings, and nobody drops you.
+- **Full downloads moved to GitHub Releases.** The Mac and Windows installs now live on the [latest release](https://github.com/Lysitt/sleeper-updates/releases/latest) page. The game still updates itself the same way.
 
 ## v0.9.1 (2026-12-03): Car shopping, alignment, new wheels
 - **Go see cars in person.** On the Market tab, "Go see the cars in person" (or "See it" on a listing) opens a full-screen view of each car for sale. Drag to walk around it, scroll to zoom. Where it sits depends on the seller: beaters at **Rusty's Salvage & Parts** (a junkyard at dusk), dailies in the seller's driveway (an online **Marketplace** ad), built and wild cars on the turntable at **Kansei Motor Gallery** (a dealership). Look it over and buy it right there.
