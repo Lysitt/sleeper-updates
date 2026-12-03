@@ -6,6 +6,18 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.9.0 (2026-12-02): Suspension and damage
+- **New Suspension tab.** With coilovers fitted you can set ride height, spring rate, bump and rebound damping, sway bars, front and rear camber, and front toe. Changes are free and apply on your next drive. Hover any setting to see what it does.
+- **Three coilover brands for every car**, each with its own look (spring, collar and top-hat colours) and its own ranges:
+  - **Sentra Street:** the all-rounder.
+  - **Kaze Track** (Known tier): firm, the most grip, camber plates.
+  - **Lowkey Static:** up to 100 mm of drop and 10 degrees of camber. It looks amazing and scrapes everything.
+- **Camber you can see:** the tops of the wheels lean in. Around -2.5 degrees is the sweet spot for cornering. Past that you lose braking and launch grip and chew through the inside of your tires.
+- **Scraping:** drop it too far and the body hits the road on dips and crests, with sparks, a grinding sound, drag and damage. A front lip sits even lower.
+- **Damage:** hard hits dent the front or rear and can knock the alignment out (the car pulls and wears tires). Scraping wears the underbody and can tear your lip clean off. A smashed nose leaks coolant and a torn-up underbody leaks oil. Fix it all in the Maintenance tab: DIY is cheaper but takes time, and alignment is a shop job.
+- Stock suspension and lowering springs drive exactly as before.
+- **Fix:** the paved meet lot counted as off-road, so cars lost grip and dragged there, and it could cost you the clean-driving bonus. It's proper pavement now.
+
 ## v0.8.1 (2026-12-02): Bug-fix pass
 - **Deliveries rebalanced:** delivery jobs were paying more than a full shift at the day job, so you could quit your job in a week on pizza runs alone. Pay is now roughly halved: still good side money, but you'll need races and sponsors to go independent.
 - **Exhaust no longer drags:** the stock and cat-back exhausts (and the pipe under the car) hung almost to the ground behind the rear bumper. They're tucked up under the car now.
