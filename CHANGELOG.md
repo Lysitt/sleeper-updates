@@ -6,6 +6,11 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.8.1 (2026-12-02): Bug-fix pass
+- **Deliveries rebalanced:** delivery jobs were paying more than a full shift at the day job, so you could quit your job in a week on pizza runs alone. Pay is now roughly halved: still good side money, but you'll need races and sponsors to go independent.
+- **Exhaust no longer drags:** the stock and cat-back exhausts (and the pipe under the car) hung almost to the ground behind the rear bumper. They're tucked up under the car now.
+- The test-day line in the activity log now uses your speed setting (km/h or mph) instead of always mph.
+
 ## v0.8.0 (2026-12-02): Real progression
 - **Own more than one car.** The new **Market** tab shows your garage bays (2 to start; rent the bigger unit for 4) and lets you switch which car is in the work bay, or sell one.
 - **Used-car market:** five new listings every morning, from $500 beaters to finished builds. Condition is hidden until you spend an hour looking a car over. Better builds show up as your rep grows; wild builds need Known.
