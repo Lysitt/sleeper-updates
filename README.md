@@ -2,7 +2,7 @@
 
 This repo only holds release files for SLEEPER. The game checks `latest.json` here on launch and updates itself.
 
-Current version: **0.9.0**
+Current version: **0.9.1**
 
 Play in your browser (solo; online needs the download): https://lysitt.github.io/sleeper-updates/
 

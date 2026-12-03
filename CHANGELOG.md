@@ -6,6 +6,15 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.9.1 (2026-12-03): Car shopping, alignment, new wheels
+- **Go see cars in person.** On the Market tab, "Go see the cars in person" (or "See it" on a listing) opens a full-screen view of each car for sale. Drag to walk around it, scroll to zoom. Where it sits depends on the seller: beaters at **Rusty's Salvage & Parts** (a junkyard at dusk), dailies in the seller's driveway (an online **Marketplace** ad), built and wild cars on the turntable at **Kansei Motor Gallery** (a dealership). Look it over and buy it right there.
+- **Alignment shop** (top of the Suspension tab): free camber and toe readings, and an $80 alignment that straightens out a car that pulls. Even without coilovers the shop can set your toe: Sharp, Factory or Stable.
+- **Dyno sessions:** pay $60 once and every pull the rest of that day is free. Tune, pull, tweak, pull again without paying each time.
+- **New wheels:** every rim was redesigned (star 5-spoke, split 5-spoke, 6-spoke forged, Y-spoke mesh, 2-piece cross-spoke, turbofan, slotted dish), plus 5 new wheels in the shop.
+- **Lowered cars finally look lowered.** Coilovers and lowering springs dropped the car physically but the body didn't move on screen. Now it sits as low as you set it, and slammed cars tuck their tires.
+- **Real fender liners:** black plastic liners now curve over each tire instead of a flat grey wall deep in the wheel well.
+- **Corsa VE reshaped:** longer cabin, shorter hood and a full-size rear door that wraps around the wheel arch. It looks like an actual 4-door sedan now.
+
 ## v0.9.0 (2026-12-02): Suspension and damage
 - **New Suspension tab.** With coilovers fitted you can set ride height, spring rate, bump and rebound damping, sway bars, front and rear camber, and front toe. Changes are free and apply on your next drive. Hover any setting to see what it does.
 - **Three coilover brands for every car**, each with its own look (spring, collar and top-hat colours) and its own ranges:
