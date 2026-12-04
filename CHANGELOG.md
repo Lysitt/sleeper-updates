@@ -6,6 +6,16 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.10.0 (2026-12-03): Car meets are here
+- **Car meets (phase 4 is done).** Every night on the back road, other people's builds roll into the meet lot: stance cars, track builds, sleepers, show cars, dailies. They park up, blip the throttle now and then, and some head out later. A crowd stands around the lot and cheers revs and burnouts.
+- **The crowd rates your car (0-100):** drop, camber, wheels, lip, exhaust, brakes, paint or wrap, power and sleeper cred, minus damage. Roll into the lot to see your rating, then stop at the lit spot to check in. You're ranked against the lot and earn rep (more for a fresh build and for winning the lot). The Day / Night tab previews tonight's meet.
+- **Shoot other people's builds.** In photo mode (F), press Tab to switch to a meet car within 40 m. A good shot sells, once per car per night; better builds pay more.
+- **Kestrel pop-up headlights.** The Kestrel's lamps now live in pop-up pods that swing up out of the hood when the lights come on. It also gets slim park/turn lamps across the nose and rectangular fog lamps in the bumper, the classic 80s hatch look.
+- **Headlights toggle with H** on every car (pop-ups fold away when they're off).
+- **Stripped interiors look right.** With the rear seats stripped you now see bare floor and a rear bulkhead instead of a hole into the body.
+- **Kestrel and Rally have their clutch pedal.** Both left the factory as manuals, so they come with a clutch pedal and drive out of the box. No pedal box needed (and they no longer get stuck on "Manual transmission but no clutch pedal").
+- **No more red glow inside the car.** The taillight glow lit up the cabin; it now only lights the road behind you.
+
 ## v0.9.3 (2026-12-03): Every car model rebuilt
 - **No more glass roofs or see-through gaps.** Windshield and rear-window glass used to spill onto the roof (the Kestrel's roof was mostly glass). Roofs are solid now and glass only sits where windows are.
 - **Real pillars.** A-, B- and C-pillars and the roof edge are part of the body, not paint strips floating on top of the glass (no more stripe across the Corsa's rear window).
