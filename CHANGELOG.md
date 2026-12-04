@@ -6,6 +6,14 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.9.3 (2026-12-03): Every car model rebuilt
+- **No more glass roofs or see-through gaps.** Windshield and rear-window glass used to spill onto the roof (the Kestrel's roof was mostly glass). Roofs are solid now and glass only sits where windows are.
+- **Real pillars.** A-, B- and C-pillars and the roof edge are part of the body, not paint strips floating on top of the glass (no more stripe across the Corsa's rear window).
+- **Clean window edges.** Side glass follows the A-pillar down, with the black panel by the mirror that real cars have. The glass sits slightly inside the body under a proper shoulder line.
+- **Smooth lights and grilles.** Headlights, taillights, grilles and intakes have clean curved edges instead of stair-steps, and nothing creeps onto the hood anymore (that's where the odd dots on the hoods came from).
+- **Rally is a real hot hatch.** Shorter roof, raked hatch glass, thick rear pillar and a roof spoiler. It no longer looks like a wagon.
+- **Details that sit on the car:** continuous door shut lines, mirrors on the doors, wipers on the glass, a black cowl at the base of the windshield, one-piece side moldings and rub strips. Corsa has a taller nose so its headlights fit; Overture's front plate no longer hangs under the bumper.
+
 ## v0.9.2 (2026-12-03): Sponsors without the nagging
 - **Sponsors are optional bonus money now.** Hit a sponsor's weekly deliverables and they pay on rent day like before. Miss a week and they simply don't pay that week: no strikes, no "one more strike" warnings, and nobody drops you.
 - **Full downloads moved to GitHub Releases.** The Mac and Windows installs now live on the [latest release](https://github.com/Lysitt/sleeper-updates/releases/latest) page. The game still updates itself the same way.
