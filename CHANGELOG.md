@@ -6,6 +6,27 @@ Every version of SLEEPER, newest first. The desktop game updates itself when you
 
 ---
 
+## v0.12.0 (2026-12-12): Walk around your garage
+- **Your garage is a real place now.** Load your save and you're standing in it, first person, with your own car parked in the bay exactly as you built it. WASD to walk, mouse to look, E to use things, Ctrl to crouch.
+  - **Sofa:** sleep, save, or quit your job once the car pays enough.
+  - **Laptop:** cars for sale, parts stores, photos, sponsors, online and money.
+  - **Garage door:** go to work, head out for the night, race, deliver or book the dyno. The button beside it opens the door so you can walk out to the driveway.
+  - **Your car:** check it, service it, fit parts, set up the suspension and paint it, with the paint preview on the real car.
+  - **Lift:** raise the car and crouch underneath for a proper look.
+  - Prefer the old menus? Settings > Classic garage.
+- **One car inside, one on the driveway.** You can drive either one, but you can only work on the car that's inside. Swap them whenever you like. The bigger unit has three bays inside.
+- **New night look.** Wet asphalt with puddles that catch the lights, sodium street lamps along the back road and the pass, haze in the headlight beams, and a properly lit meet lot and drag strip. The Graphics setting controls the expensive effects. The browser version gets the wet road and the lamps, without the haze and reflections.
+- **Every car reworked.** The fenders cover the tires now, the black slivers around the arches are gone, and the stock exhaust, mud flaps and door mirrors are redone. The rear-view mirror and dashcam are mounted to the windshield instead of floating.
+- **Real undercarriages.** Stamped floor pans, frame rails, brake lines, oil pan and filter, catalytic converter, resonator, strapped fuel tank and spare wheel well, with a driveshaft and diff on the Kestrel.
+- **New music** in the menu, in the garage and during races.
+- **Balance:**
+  - One outing a night: a night run, a race or a delivery. Online sessions don't count.
+  - Each race can be run once a night, and race winnings count toward independence after the entry fee.
+  - Two paid photos a night, and they pay more as your reputation grows. Photo rep only comes from shots that sell.
+  - The sleeper bonus compares your car to its own stock power, so a cheap car built up beats a quick car built a little.
+  - The top rivals run turbos now.
+- **Fixes:** tier-locked parts can't sneak in on a car from the market, winning a race no longer blocks the night run's rival pot, and the day's car listings stay put when you're promoted.
+
 ## v0.11.0 (2026-12-06): Turbos, superchargers, ITBs, launch tuning and a full sound pass
 - **The game has sound now, not just engines.** Night ambience on every road (crickets and wind on the back road, owls and gusts up the pass, floodlight buzz at the strip), a chatting crowd at the meet that cheers your revs and burnouts, gravel crunch when you run wide, crash and bump sounds, the starter when you set off, the blow-off valve, belt snaps and blown engines. In the garage: room tone and lo-fi music, air tools and ratchets when parts go on, the cash register, spray guns and wrap squeegees, a camera shutter in photo mode. Race countdown beeps, win/lose stingers and a fanfare when you move up a rep tier. The menu has its own night-drive track.
 - **New engine sound.** Every car's engine was rebuilt from scratch: four cylinders firing with the uneven lope of a real I4, exhaust pipe resonance, muffler body, flow rasp, intake roar and valvetrain tick, recorded at ten rpm points on and off throttle, low and high cam. The stock exhaust hums, the resonated cat-back is clean and sings up top, the straight pipe roars and crackles on overrun. Idle is a smooth, quiet burble instead of a sputter. Turbo whistle, blower whine, blow-off, pops, ITB howl and tire squeal still ride on top.
